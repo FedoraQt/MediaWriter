@@ -37,7 +37,7 @@ ApplicationWindow {
     property int selectedVersion: Units.Source.Product
     property int selectedOption: Units.MainSelect.Download
     property bool eraseVariant: false
-    property bool altPressed: mnemonicFilter.altPressed
+    property bool mnemonicModifierPressed: mnemonicFilter.mnemonicModifierPressed
 
     // Whether any modal dialog is currently open; the mnemonics of the page
     // below it are suspended while one is, so only its own shortcuts react
@@ -75,7 +75,7 @@ ApplicationWindow {
     // markup tags is underlined and the label is left untouched when the
     // letter is not present, so no translation can ever be broken by this.
     function mnemonic(text, key) {
-        if (!altPressed)
+        if (!mnemonicModifierPressed)
             return text
         var pos = mnemonicIndex(text, key)
         if (pos === -1)

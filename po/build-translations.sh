@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Requires polib to generate the mnemonic key map: python3 -m pip install polib
+set -e
+
 ####### App translations
 rm -f *.qm
 
@@ -14,6 +17,9 @@ for i in `ls mediawriter_*.po`; do
     echo -e "\t\t<file>${LANGCODE}.qm</file>" >> ../src/translations/translations.qrc
 done
 echo -e '\t</qresource>\n</RCC>' >> ../src/translations/translations.qrc
+
+####### Mnemonic keys
+./generate-mnemonic-keys.py ../src/app/mnemonicmap.cpp
 
 ####### Appstream metadata
 for i in `ls mediawriter_*.po`; do
