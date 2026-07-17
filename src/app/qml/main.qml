@@ -37,6 +37,35 @@ ApplicationWindow {
     property int selectedVersion: Units.Source.Product
     property int selectedOption: Units.MainSelect.Download
     property bool eraseVariant: false
+    property bool altPressed: mnemonicFilter.altPressed
+
+    // Underlines the mnemonic key letter in the label while Alt is held. The
+    // key letter is deliberately kept out of the translatable string: the
+    // first case-insensitive occurrence outside markup tags is underlined and
+    // the label is left untouched when the letter is not present, so no
+    // translation can ever be broken by this.
+    function mnemonic(text, key) {
+        if (altPressed && key.length === 1) {
+            var lower = text.toLowerCase()
+            var needle = key.toLowerCase()
+            var pos = 0
+            while (pos < lower.length) {
+                var tag = lower.indexOf("<", pos)
+                if (tag === -1)
+                    tag = lower.length
+                var hit = lower.indexOf(needle, pos)
+                if (hit !== -1 && hit < tag)
+                    return text.slice(0, hit) + "<u>" + text.charAt(hit) + "</u>" + text.slice(hit + 1)
+                if (tag >= lower.length)
+                    break
+                var end = lower.indexOf(">", tag)
+                if (end === -1)
+                    break
+                pos = end + 1
+            }
+        }
+        return text
+    }
     
     StackView {
         id: stackView

@@ -85,10 +85,10 @@ Page {
                 elide: QQC2.Label.ElideRight
             }
 
-            QQC2.Button {
+            MnemonicButton {
                 id: selectFileButton
                 Layout.alignment: Qt.AlignRight
-                text: qsTr("Select...")
+                mnemonicText: qsTr("Select...")
                 onClicked: {
                     if (portalFileDialog.isAvailable)
                         portalFileDialog.open()
@@ -147,8 +147,8 @@ Page {
             level: 1
         }
 
-        QQC2.CheckBox {
-            text: qsTr("Delete download after writing")
+        MnemonicCheckBox {
+            mnemonicText: qsTr("Delete download after writing")
             onCheckedChanged: mainWindow.eraseVariant = !mainWindow.eraseVariant
         }
     }

@@ -32,24 +32,24 @@ Page {
         text: qsTr("Select from:")
     }
 
-    QQC2.RadioButton {
+    MnemonicRadioButton {
         checked: true
-        text: qsTr("Official Editions")
+        mnemonicText: qsTr("Official Editions")
         onClicked: changeFilter(Units.Source.Product)
     }
 
-    QQC2.RadioButton {
-        text: qsTr("Atomic Desktops")
+    MnemonicRadioButton {
+        mnemonicText: qsTr("Atomic Desktops")
         onClicked: changeFilter(Units.Source.Emerging)
     }
 
-    QQC2.RadioButton {
-        text: qsTr("Spins")
+    MnemonicRadioButton {
+        mnemonicText: qsTr("Spins")
         onClicked: changeFilter(Units.Source.Spins)
     }
 
-    QQC2.RadioButton {
-        text: qsTr("Labs")
+    MnemonicRadioButton {
+        mnemonicText: qsTr("Labs")
         onClicked: changeFilter(Units.Source.Labs)
     }
 
