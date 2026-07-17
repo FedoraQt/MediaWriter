@@ -37,6 +37,51 @@ ApplicationWindow {
     property int selectedVersion: Units.Source.Product
     property int selectedOption: Units.MainSelect.Download
     property bool eraseVariant: false
+    property bool altPressed: mnemonicFilter.altPressed
+
+    // Whether any modal dialog is currently open; the mnemonics of the page
+    // below it are suspended while one is, so only its own shortcuts react
+    readonly property bool modalOpen: aboutDialog.visible || cancelDialog.visible || deviceWarningDialog.visible
+
+    // Returns the index of the first case-insensitive occurrence of the key
+    // letter outside markup tags, or -1 when the letter is not part of the
+    // label. Characters are compared one by one, because lowercasing the
+    // whole text first could change its length and shift the result, as it
+    // happens for letters such as "İ".
+    function mnemonicIndex(text, key) {
+        if (key.length !== 1)
+            return -1
+        var needle = key.toLowerCase()
+        var inTag = false
+        for (var i = 0; i < text.length; ++i) {
+            var letter = text.charAt(i)
+            if (letter === "<") {
+                inTag = true
+                continue
+            }
+            if (letter === ">") {
+                inTag = false
+                continue
+            }
+            if (!inTag && letter.toLowerCase() === needle)
+                return i
+        }
+        return -1
+    }
+
+    // Underlines the mnemonic key letter in the label while the mnemonic
+    // modifier is held. The key letter is deliberately kept out of the
+    // translatable string: the first case-insensitive occurrence outside
+    // markup tags is underlined and the label is left untouched when the
+    // letter is not present, so no translation can ever be broken by this.
+    function mnemonic(text, key) {
+        if (!altPressed)
+            return text
+        var pos = mnemonicIndex(text, key)
+        if (pos === -1)
+            return text
+        return text.slice(0, pos) + "<u>" + text.charAt(pos) + "</u>" + text.slice(pos + 1)
+    }
     
     StackView {
         id: stackView

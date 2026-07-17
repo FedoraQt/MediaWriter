@@ -51,14 +51,16 @@ ModalDialog {
                 Layout.fillWidth: true
             }
 
-            QQC2.Button {
+            MnemonicButton {
                 id: cancelButton
+                mnemonicText: qsTr("Cancel")
+                shortcutActive: deviceWarningDialog.visible
                 onClicked: deviceWarningDialog.close()
-                text: qsTr("Cancel")
             }
 
-            QQC2.Button {
+            MnemonicButton {
                 id: continueButton
+                shortcutActive: deviceWarningDialog.visible
                 onClicked: {
                     deviceWarningDialog.close()
                     selectedPage = Units.Page.DownloadPage
@@ -67,7 +69,7 @@ ModalDialog {
                         drives.selected.write(releases.variant)
                     }
                 }
-                text: {
+                mnemonicText: {
                     const variant = releases.selected && releases.selected.version ? releases.selected.version.variant : null
                     if (selectedOption === Units.MainSelect.Write || (variant && downloadManager.isDownloaded(variant.url)))
                         return qsTr("Write")

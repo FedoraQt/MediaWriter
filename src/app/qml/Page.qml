@@ -23,6 +23,8 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 
 QQC2.Page {
+    id: page
+
     default property alias content: layout.children
 
     property alias imageSource: image.source
@@ -33,8 +35,8 @@ QQC2.Page {
     property alias layoutSpacing: layout.spacing
 
     // Button.Text
-    property alias previousButtonText: prevButton.text
-    property alias nextButtonText: nextButton.text
+    property alias previousButtonText: prevButton.mnemonicText
+    property alias nextButtonText: nextButton.mnemonicText
 
     // Button.Visible
     property alias previousButtonVisible: prevButton.visible
@@ -47,6 +49,11 @@ QQC2.Page {
     // Button.Clicked
     signal previousButtonClicked()
     signal nextButtonClicked()
+
+    // Whether the mnemonics of this page may react to their shortcuts: this
+    // page must be the one currently shown by the stack view and no modal
+    // dialog may be open over it
+    readonly property bool mnemonicPageActive: stackView.currentItem === page && !mainWindow.modalOpen
 
     ColumnLayout {
         id: mainLayout
@@ -94,9 +101,9 @@ QQC2.Page {
 
             Layout.alignment: Qt.AlignBottom
 
-            QQC2.Button {
+            MnemonicButton {
                 id: prevButton
-                text: qsTr("Previous")
+                mnemonicText: qsTr("Previous")
                 onClicked: previousButtonClicked()
             }
 
@@ -104,10 +111,10 @@ QQC2.Page {
                 Layout.fillWidth: true
             }
 
-            QQC2.Button {
+            MnemonicButton {
                 id: nextButton
-                text: qsTr("Next")
-                onClicked: nextButtonClicked();
+                mnemonicText: qsTr("Next")
+                onClicked: nextButtonClicked()
             }
         }
     }
