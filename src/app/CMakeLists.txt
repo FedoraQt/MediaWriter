@@ -8,6 +8,8 @@ set(MEDIAWRITER_SRCS
     downloadmanager.cpp
     drivemanager.cpp
     main.cpp
+    mnemonicfilter.cpp
+    mnemonicmap.cpp
     notifications.cpp
     portalfiledialog.cpp
     releasemanager.cpp

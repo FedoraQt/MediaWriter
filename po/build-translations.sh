@@ -15,6 +15,9 @@ for i in `ls mediawriter_*.po`; do
 done
 echo -e '\t</qresource>\n</RCC>' >> ../src/translations/translations.qrc
 
+####### Mnemonic keys
+./generate-mnemonic-keys.py ../src/app/mnemonicmap.cpp
+
 ####### Appstream metadata
 for i in `ls mediawriter_*.po`; do
     echo $i
