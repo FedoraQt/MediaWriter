@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-24 15:36+0100\n"
-"PO-Revision-Date: 2026-11-21 16:29+0000\n"
+"PO-Revision-Date: 2026-12-03 15:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/fedora-"
 "media-writer/mediawriter/lv/>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: ../src/app/qml/AboutDialog.qml:48
 msgctxt "AboutDialog|"
@@ -181,7 +181,7 @@ msgstr "Lejupielāžu mapē beidzās vieta."
 #: ../src/app/downloadmanager.cpp:337
 msgctxt "Download|"
 msgid "The download file is not writable."
-msgstr "Lejupielādes fails nav ierakstāms."
+msgstr "Lejupielādes datne nav ierakstāma."
 
 #: ../src/app/downloadmanager.cpp:425
 msgctxt "Download|"
@@ -398,7 +398,7 @@ msgstr "Aparatūras arhitektūra"
 #: ../src/app/qml/DrivePage.qml:76
 msgctxt "DrivePage|"
 msgid "Selected file"
-msgstr "Izvēlētais fails"
+msgstr "Izvēlētā datne"
 
 #: ../src/app/qml/DrivePage.qml:83
 msgctxt "DrivePage|"
@@ -413,12 +413,12 @@ msgstr "Izvēlēties..."
 #: ../src/app/qml/DrivePage.qml:108
 msgctxt "DrivePage|"
 msgid "Image files"
-msgstr "Tēlu faili"
+msgstr "Tēlu datnes"
 
 #: ../src/app/qml/DrivePage.qml:108
 msgctxt "DrivePage|"
 msgid "All files (*)"
-msgstr "Visi faili (*)"
+msgstr "Visas datnes (*)"
 
 #: ../src/app/qml/DrivePage.qml:119
 msgctxt "DrivePage|"
@@ -473,7 +473,7 @@ msgstr "Lejupielādēt automātiski"
 #: ../src/app/qml/MainPage.qml:40
 msgctxt "MainPage|"
 msgid "Select .iso file"
-msgstr "Izvēlēties .iso failu"
+msgstr "Izvēlēties .iso datni"
 
 #: ../src/app/qml/MainPage.qml:50
 #, qt-format
@@ -505,17 +505,17 @@ msgstr "Nākamais"
 #: ../src/app/portalfiledialog.cpp:143
 msgctxt "PortalFileDialog|"
 msgid "Image files"
-msgstr "Tēlu faili"
+msgstr "Tēlu datnes"
 
 #: ../src/app/portalfiledialog.cpp:153
 msgctxt "PortalFileDialog|"
 msgid "All files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: ../src/app/portalfiledialog.cpp:162
 msgctxt "PortalFileDialog|"
 msgid "Open File"
-msgstr "Atvērt failu"
+msgstr "Atvērt datni"
 
 #: ../src/helper/win/writejob.cpp:360
 #, qt-format
@@ -550,7 +550,7 @@ msgstr "%1 baits(-i)"
 #: ../src/app/releasemanager.cpp:422
 msgctxt "Release|"
 msgid "Pick a file from your drive(s)"
-msgstr "Izvēlieties failu no sava datu nesēja(-iem)"
+msgstr "Izvēlieties datni no sava datu nesēja(-iem)"
 
 #: ../src/app/releasemanager.cpp:423
 msgctxt "Release|"
@@ -643,12 +643,12 @@ msgstr "Lejupielādētais tēls ir bojāts"
 #: ../src/app/releasemanager.cpp:981
 msgctxt "ReleaseVariant|"
 msgid "The downloaded file is not readable."
-msgstr "Lejupielādētais fails nav nolasāms."
+msgstr "Lejupielādētā datne nav nolasāma."
 
 #: ../src/app/releasemanager.cpp:992
 msgctxt "ReleaseVariant|"
 msgid "Unable to rename the temporary file."
-msgstr "Nevarēja pārdēvēt pagaidu failu."
+msgstr "Nevarēja pārdēvēt pagaidu datni."
 
 #: ../src/app/releasemanager.h:378
 msgctxt "ReleaseVariant|"
@@ -673,7 +673,7 @@ msgstr "Gatavs ierakstīšanai"
 #: ../src/app/releasemanager.h:382
 msgctxt "ReleaseVariant|"
 msgid "Image file was saved to your downloads folder. Writing is not possible"
-msgstr "Tēla fails tika saglabāts lejupielāžu mapē. Ierakstīšana nav iespējama"
+msgstr "Tēla datne tika saglabāta lejupielāžu mapē. Ierakstīšana nav iespējama"
 
 #: ../src/app/releasemanager.h:383
 msgctxt "ReleaseVariant|"
@@ -736,17 +736,17 @@ msgstr "Mērķa datu nesējs nav ierakstāms"
 #: ../src/helper/linux/restorejob.cpp:100
 msgctxt "RestoreJob|"
 msgid "Failed to get file size"
-msgstr "Neizdevās iegūt faila izmēru"
+msgstr "Neizdevās iegūt datnes izmēru"
 
 #: ../src/helper/linux/restorejob.cpp:107
 msgctxt "RestoreJob|"
 msgid "File size is smaller than 128 blocks"
-msgstr "Faila izmērs ir mazāks par 128 blokiem"
+msgstr "Datnes izmērs ir mazāks par 128 blokiem"
 
 #: ../src/helper/linux/restorejob.cpp:114
 msgctxt "RestoreJob|"
 msgid "Failed to move file pointer to the end region"
-msgstr "Neizdevās pārvietot faila rādītāju uz beigu apgabalu"
+msgstr "Neizdevās pārvietot datnes rādītāju uz beigu apgabalu"
 
 #: ../src/helper/linux/restorejob.cpp:131
 msgctxt "RestoreJob|"
@@ -796,7 +796,7 @@ msgstr "Neizdevās iegūt datu nesēja GUID sējuma ceļu"
 #: ../src/helper/win/restorejob.cpp:189
 msgctxt "RestoreJob|"
 msgid "Failed to mount the new partition"
-msgstr "Neizdevās montēt jauno nodalījumu"
+msgstr "Neizdevās piemontēt jauno nodalījumu"
 
 #: ../src/helper/win/restorejob.cpp:200
 msgctxt "RestoreJob|"
@@ -928,13 +928,13 @@ msgstr "Mērķa datu nesējs nav ierakstāms"
 #: ../src/helper/win/writejob.cpp:307
 msgctxt "WriteJob|"
 msgid "There is not enough memory to decompress the file."
-msgstr "Nepietiek atmiņas faila atspiešanai."
+msgstr "Nepietiek atmiņas datnes atspiešanai."
 
 #: ../src/helper/linux/writejob.cpp:124 ../src/helper/mac/writejob.cpp:264
 #: ../src/helper/win/writejob.cpp:312
 msgctxt "WriteJob|"
 msgid "The downloaded compressed file is corrupted."
-msgstr "Lejupielādētais saspiestais fails ir bojāts."
+msgstr "Lejupielādētā saspiestā datne ir bojāta."
 
 #: ../src/helper/linux/writejob.cpp:127 ../src/helper/mac/writejob.cpp:267
 #: ../src/helper/win/writejob.cpp:315
@@ -1025,7 +1025,7 @@ msgstr "Ierakstīts %1 no %2"
 #: ../src/helper/win/writejob.cpp:454
 msgctxt "WriteJob|"
 msgid "Failed to read the image file: "
-msgstr "Neizdevās nolasīt tēla failu: "
+msgstr "Neizdevās nolasīt tēla datni: "
 
 #: ../src/helper/win/writejob.cpp:460
 #, qt-format
