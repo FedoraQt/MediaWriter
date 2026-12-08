@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-24 15:36+0100\n"
-"PO-Revision-Date: 2026-12-07 12:18+0000\n"
+"PO-Revision-Date: 2026-12-08 10:52+0000\n"
 "Last-Translator: woy agi <re1qnb5mq@mozmail.com>\n"
 "Language-Team: Bengali <https://translate.fedoraproject.org/projects/fedora-"
 "media-writer/mediawriter/bn/>\n"
@@ -69,6 +69,7 @@ msgid ""
 "Download and media writing will be aborted. This process can be resumed any "
 "time later."
 msgstr ""
+"ডাউনলোড ও মিডিয়াতে লেখা বন্ধ করা হবে। এই প্রক্রিয়াটি পরে যেকোনো সময় আবার শুরু করা যাবে।"
 
 #: ../src/app/qml/CancelDialog.qml:78
 msgctxt "CancelDialog|"
@@ -76,6 +77,7 @@ msgid ""
 "Writing process will be aborted and your drive will have to be restored "
 "afterwards."
 msgstr ""
+"লেখার প্রক্রিয়াটি বাতিল করা হবে, এবং এরপর তোমার ড্রাইভটি পুনরুদ্ধার করতে হবে।"
 
 #: ../src/app/qml/CancelDialog.qml:80
 msgctxt "CancelDialog|"
@@ -119,6 +121,8 @@ msgid ""
 "The entire device (all of %1) will be erased and the selected image will be "
 "written to it. Do you want to continue?"
 msgstr ""
+"সম্পূর্ণ ডিভাইসটি (%1-এর সবকিছুসহ) মুছে ফেলা হবে এবং নির্বাচিত ইমেজটি এতে লেখা হবে। "
+"তুমি কি চালিয়ে যেতে চাও?"
 
 #: ../src/app/qml/DeviceWarningDialog.qml:72
 msgctxt "DeviceWarningDialog|"
@@ -168,7 +172,7 @@ msgstr ""
 #: ../src/app/downloadmanager.cpp:335
 msgctxt "Download|"
 msgid "You ran out of space in your Downloads folder."
-msgstr ""
+msgstr "তোমার ডাইনলোডস ফোল্ডারে জায়গা শেষ হয়ে গেছে।"
 
 #: ../src/app/downloadmanager.cpp:337
 msgctxt "Download|"
@@ -246,18 +250,18 @@ msgstr " (%1"
 #: ../src/app/qml/DownloadPage.qml:73
 msgctxt "DownloadPage|"
 msgid "Your drive was unplugged during the process"
-msgstr ""
+msgstr "প্রক্রিয়া চলাকালে তোমার ড্রাইভটি খুলে ফেলা হয়েছে"
 
 #: ../src/app/qml/DownloadPage.qml:106
 msgctxt "DownloadPage|"
 msgid "Downloads are saved to the downloads folder."
-msgstr ""
+msgstr "ডাউনলোডগুলো Downloads ফোল্ডারে সংরক্ষণ করা হয়।"
 
 #: ../src/app/qml/DownloadPage.qml:116
 #, qt-format
 msgctxt "DownloadPage|"
 msgid "By writing, you will lose all of the data on %1."
-msgstr ""
+msgstr "লিখলে, %1-এর সব ডেটা হারিয়ে যাবে।"
 
 #: ../src/app/qml/DownloadPage.qml:124
 msgctxt "DownloadPage|"
@@ -271,6 +275,8 @@ msgid ""
 "normal by running Fedora Media Writer again and selecting the Restore "
 "option."
 msgstr ""
+"তোমার ড্রাইভের ধারণক্ষমতা কমিয়ে আনা হচ্ছে। ফেডোরা মিডিয়া রাইটার আবার চালিয়ে পুনরুদ্ধার নির্বাচন "
+"করলে তুমি ড্রাইভটিকে আগের স্বাভাবিক ধারণক্ষমতায় ফিরিয়ে নিতে পারবে।"
 
 #: ../src/app/qml/DownloadPage.qml:141
 msgctxt "DownloadPage|"
@@ -291,7 +297,7 @@ msgid ""
 "with Fedora and how to create bootable media for it."
 msgstr ""
 "আপনার বোর্ড বা ডিভাইসটি এখনও ফেডোরা মিডিয়া রাইটার দ্বারা সমর্থিত নয়। ফেডোরার সাথে এর "
-"সামঞ্জস্য এবং এর জন্য কিভাবে বুটযোগ্য মিডিয়া তৈরি করবে, সে সম্পর্কে আরও জানতে অনুগ্রহ করে "
+"সামঞ্জস্য এবং এর জন্য কিভাবে বুটযোগ্য মিডিয়া তৈরি করবে, সে সম্পর্কে আরও জানতে অনুগ্রহ করে "
 "<a href=%1>এই পৃষ্ঠাটি</a> দেখো।"
 
 #: ../src/app/qml/DownloadPage.qml:160
@@ -301,12 +307,13 @@ msgid ""
 "The selected drive's size is %1. It's possible you have selected an external "
 "drive by accident!"
 msgstr ""
+"নির্বাচিত ড্রাইভটির আকার %1। ভুল করে তুমি কোনো বাহ্যিক ড্রাইভ নির্বাচন করে থাকতে পারো!"
 
 #: ../src/app/qml/DownloadPage.qml:168
 #, qt-format
 msgctxt "DownloadPage|"
 msgid "Restart and boot from %1 to start using %2."
-msgstr ""
+msgstr "রিস্টার্ট করে %1 থেকে বুট করো, যদি %2 ব্যবহার শুরু করতে চাও।"
 
 #: ../src/app/qml/DownloadPage.qml:235
 msgctxt "DownloadPage|"
@@ -331,17 +338,17 @@ msgstr "আবার চেষ্টা"
 #: ../src/app/drivemanager.cpp:288
 msgctxt "Drive|"
 msgid "The drive was removed while it was written to."
-msgstr ""
+msgstr "ড্রাইভে লেখার সময় সেটি সরিয়ে ফেলা হয়েছে।"
 
 #: ../src/app/drivemanager.cpp:391
 msgctxt "Drive|"
 msgid "This drive is not large enough."
-msgstr ""
+msgstr "এই ড্রাইভটি যথেষ্ট বড় না।"
 
 #: ../src/app/drivemanager.cpp:397
 msgctxt "Drive|"
 msgid "Could not find the helper binary. Check your installation."
-msgstr ""
+msgstr "সহায়ক বাইনারিটি খুঁজে পাওয়া যায়নি। তোমার ইনস্টলেশন পরীক্ষা করো।"
 
 #: ../src/app/drivemanager.cpp:435
 msgctxt "Drive|"
@@ -368,7 +375,7 @@ msgstr "ত্রুটি"
 #, qt-format
 msgctxt "Drive|"
 msgid "Writing %1 failed"
-msgstr ""
+msgstr "%1 লেখা ব্যর্থ হয়েছে"
 
 #: ../src/app/qml/DrivePage.qml:30
 msgctxt "DrivePage|"
@@ -448,7 +455,7 @@ msgstr ""
 #: ../src/app/linuxdrivemanager.cpp:137
 msgctxt "LinuxDriveProvider|"
 msgid "UDisks2 seems to be unavailable or unaccessible on your system."
-msgstr ""
+msgstr "তোমার সিস্টেমে UDisks2 সম্ভবত উপলভ্য নয় বা অ্যাক্সেস করা যাচ্ছে না।"
 
 #: ../src/app/qml/MainPage.qml:29
 msgctxt "MainPage|"
@@ -582,6 +589,7 @@ msgstr "ইন্টেল/এএমডি ৬৪বিট"
 msgctxt "ReleaseArchitecture|"
 msgid "ISO format image for Intel, AMD and other compatible PCs (64-bit)"
 msgstr ""
+"Intel, AMD এবং অন্যান্য সামঞ্জস্যপূর্ণ ৬৪-বিট পিসির জন্য ISO ফরম্যাটের ইমেজ"
 
 #: ../src/app/releasemanager.cpp:1107
 msgctxt "ReleaseArchitecture|"
@@ -592,6 +600,7 @@ msgstr "ইন্টেল/এএমডি ৩২বিট"
 msgctxt "ReleaseArchitecture|"
 msgid "ISO format image for Intel, AMD and other compatible PCs (32-bit)"
 msgstr ""
+"ISO ফরম্যাটের ইমেজ, Intel, AMD এবং অন্যান্য সামঞ্জস্যপূর্ণ ৩২-বিট পিসির জন্য"
 
 #: ../src/app/releasemanager.cpp:1108
 msgctxt "ReleaseArchitecture|"
@@ -602,7 +611,7 @@ msgstr "আর্ম  সং৭"
 msgctxt "ReleaseArchitecture|"
 msgid ""
 "LZMA-compressed raw image for ARM v7-A machines like the Raspberry Pi 2 and 3"
-msgstr ""
+msgstr "LZMA-সংকোচিত raw ইমেজ, রাস্পবেরি পাই ২ ও ৩-এর মতো ARM v7-A মেশিনের জন্য"
 
 #: ../src/app/releasemanager.cpp:1109
 msgctxt "ReleaseArchitecture|"
@@ -658,6 +667,7 @@ msgstr ""
 msgctxt "ReleaseVariant|"
 msgid "Image file was saved to your downloads folder. Writing is not possible"
 msgstr ""
+"ইমেজ ফাইলটি তোমার ডাউনলোডস ফোল্ডারে সংরক্ষণ করা হয়েছে। এটি লেখা সম্ভব নয়"
 
 #: ../src/app/releasemanager.h:383
 msgctxt "ReleaseVariant|"
@@ -705,12 +715,12 @@ msgstr "%1 বেটা"
 #, qt-format
 msgctxt "ReleaseVersion|"
 msgid "%1 Release Candidate"
-msgstr ""
+msgstr "%1 বিতরণের প্রার্থী"
 
 #: ../src/helper/linux/restorejob.cpp:73
 msgctxt "RestoreJob|"
 msgid "Failed to open device for writing"
-msgstr ""
+msgstr "লেখার জন্য ডিভাইসটি খোলা যায়নি"
 
 #: ../src/helper/linux/restorejob.cpp:88 ../src/helper/linux/restorejob.cpp:123
 msgctxt "RestoreJob|"
@@ -725,12 +735,12 @@ msgstr ""
 #: ../src/helper/linux/restorejob.cpp:107
 msgctxt "RestoreJob|"
 msgid "File size is smaller than 128 blocks"
-msgstr ""
+msgstr "ফাইলের আকার ১২৮ ব্লকের চেয়ে ছোট"
 
 #: ../src/helper/linux/restorejob.cpp:114
 msgctxt "RestoreJob|"
 msgid "Failed to move file pointer to the end region"
-msgstr ""
+msgstr "ফাইল পয়েন্টারটিকে শেষের অবস্থান আনা যায়নি"
 
 #: ../src/helper/linux/restorejob.cpp:131
 msgctxt "RestoreJob|"
@@ -745,12 +755,12 @@ msgstr ""
 #: ../src/helper/win/restorejob.cpp:78
 msgctxt "RestoreJob|"
 msgid "Failed to remove partitions from the drive"
-msgstr ""
+msgstr "ড্রাইভ থেকে পার্টিশনগুলো সরানো যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:87
 msgctxt "RestoreJob|"
 msgid "Failed to open the drive for formatting"
-msgstr ""
+msgstr "ফরম্যাট করার জন্য ড্রাইভটি খোলা যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:102
 msgctxt "RestoreJob|"
@@ -760,22 +770,22 @@ msgstr ""
 #: ../src/helper/win/restorejob.cpp:124
 msgctxt "RestoreJob|"
 msgid "Failed to clear the partition table on the drive"
-msgstr ""
+msgstr "ড্রাইভের পার্টিশন টেবিল মুছে ফেলা যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:138
 msgctxt "RestoreJob|"
 msgid "Failed to set the drive to RAW partition style"
-msgstr ""
+msgstr "ড্রাইভটিকে RAW পার্টিশন স্টাইলে সেট করা যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:152
 msgctxt "RestoreJob|"
 msgid "Failed to create a GPT partition on the drive"
-msgstr ""
+msgstr "ড্রাইভে GPT পার্টিশন তৈরি করা যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:171
 msgctxt "RestoreJob|"
 msgid "Failed to get GUID volume path on the drive"
-msgstr ""
+msgstr "ড্রাইভের GUID ভলিউম পাথ পাওয়া যায়নি"
 
 #: ../src/helper/win/restorejob.cpp:189
 msgctxt "RestoreJob|"
@@ -785,7 +795,7 @@ msgstr ""
 #: ../src/helper/win/restorejob.cpp:200
 msgctxt "RestoreJob|"
 msgid "Failed to format the partition to exFAT"
-msgstr ""
+msgstr "পার্টিশনটি exFAT-এ ফরম্যাট করা যায়নি"
 
 #: ../src/app/qml/RestorePage.qml:39
 #, qt-format
@@ -824,6 +834,8 @@ msgid ""
 "<p align=\"justify\">Please wait while Fedora Media Writer restores your "
 "portable drive.</p>"
 msgstr ""
+"<p align=\"justify\">ফেডোরা মিডিয়া রাইটার তোমার পোর্টেবল ড্রাইভটি পুনরুদ্ধার করা পর্যন্ত "
+"অপেক্ষা করো।</p>"
 
 #: ../src/app/qml/RestorePage.qml:103
 msgctxt "RestorePage|"
@@ -836,6 +848,8 @@ msgid ""
 "Unfortunately, an error occurred during the process. Please try restoring "
 "the drive using your system tools."
 msgstr ""
+"দুর্ভাগ্যজনকভাবে, প্রক্রিয়াটির সময় একটি সমস্যা হয়েছে। তোমার সিস্টেমের টুল ব্যবহার করে "
+"ড্রাইভটি পুনরুদ্ধার করার চেষ্টা করো।"
 
 #: ../src/app/qml/RestorePage.qml:122
 msgctxt "RestorePage|"
@@ -908,13 +922,13 @@ msgstr ""
 #: ../src/helper/win/writejob.cpp:307
 msgctxt "WriteJob|"
 msgid "There is not enough memory to decompress the file."
-msgstr ""
+msgstr "ফাইলটি ডিকম্প্রেস করার জন্য পর্যাপ্ত মেমোরি নেই।"
 
 #: ../src/helper/linux/writejob.cpp:124 ../src/helper/mac/writejob.cpp:264
 #: ../src/helper/win/writejob.cpp:312
 msgctxt "WriteJob|"
 msgid "The downloaded compressed file is corrupted."
-msgstr ""
+msgstr "ডাউনলোড করা সংকুচিত ফাইলটি ক্ষতিগ্রস্ত।"
 
 #: ../src/helper/linux/writejob.cpp:127 ../src/helper/mac/writejob.cpp:267
 #: ../src/helper/win/writejob.cpp:315
@@ -958,12 +972,12 @@ msgstr ""
 #: ../src/helper/win/writejob.cpp:155
 msgctxt "WriteJob|"
 msgid "Failed to remove partitions from the drive"
-msgstr ""
+msgstr "ড্রাইভ থেকে পার্টিশনগুলো সরানো যায়নি"
 
 #: ../src/helper/win/writejob.cpp:164
 msgctxt "WriteJob|"
 msgid "Failed to open the drive for formatting"
-msgstr ""
+msgstr "ফরম্যাট করার জন্য ড্রাইভটি খোলা যায়নি"
 
 #: ../src/helper/win/writejob.cpp:170
 msgctxt "WriteJob|"
@@ -994,7 +1008,7 @@ msgstr ""
 #: ../src/helper/win/writejob.cpp:435
 msgctxt "WriteJob|"
 msgid "The last block was not fully written"
-msgstr ""
+msgstr "শেষ ব্লকটি সম্পূর্ণভাবে লেখা হয়নি"
 
 #: ../src/helper/win/writejob.cpp:428
 #, qt-format
@@ -1011,12 +1025,12 @@ msgstr ""
 #, qt-format
 msgctxt "WriteJob|"
 msgid "Failed to write entire image. Total written: %1 out of %2"
-msgstr ""
+msgstr "সম্পূর্ণ ইমেজ লেখা যায়নি। মোট লেখা হয়েছে: %2-এর মধ্যে %1"
 
 #: ../src/helper/win/writejob.cpp:480
 msgctxt "WriteJob|"
 msgid "Couldn't seek to the beginning of the drive for verification"
-msgstr ""
+msgstr "যাচাইয়ের জন্য ড্রাইভের শুরুর অবস্থান যাওয়া যায়নি"
 
 #: ../src/app/qml/main.qml:80 ../src/app/qml/main.qml:127
 msgctxt "main|"
@@ -1043,7 +1057,7 @@ msgstr "পুনুদ্ধার"
 #: ../src/app/data/org.fedoraproject.MediaWriter.metainfo.xml.in:9
 #: ../src/app/data/org.fedoraproject.MediaWriter.desktop:3
 msgid "Fedora Media Writer"
-msgstr ""
+msgstr "ফেডোরা মিডিয়া রাইটার"
 
 #. (itstool) path: component/summary
 #: ../src/app/data/org.fedoraproject.MediaWriter.metainfo.xml.in:10
@@ -1072,6 +1086,8 @@ msgid ""
 "Fedora Media Writer can also write other bootable ISOs loaded from your "
 "local disk, but keep in mind that it's only tested with Fedora images."
 msgstr ""
+"ফেডোরা মিডিয়া রাইটার তোমার স্থানীয় ডিস্কে থাকা অন্য বুটযোগ্য ISO-ও লিখতে পারে, তবে মনে "
+"রেখো, এটি শুধু ফেডোরা ইমেজের সাথে পরীক্ষা করা হয়েছে।"
 
 #. (itstool) path: keywords/keyword
 #: ../src/app/data/org.fedoraproject.MediaWriter.metainfo.xml.in:20
@@ -1115,7 +1131,7 @@ msgstr "মিডিয়া"
 
 #: ../src/app/data/org.fedoraproject.MediaWriter.desktop:48
 msgid "Write Fedora images to your portable drives"
-msgstr ""
+msgstr "তোমার পোর্টেবল ড্রাইভে Fedora ইমেজ লেখো"
 
 #: ../src/app/data/org.fedoraproject.MediaWriter.desktop:98
 msgid "fmw;usb;iso;bootable;"
@@ -1145,6 +1161,11 @@ msgid ""
 "or download it manually from:\n"
 "https://aka.ms/vs/17/release/vc_redist.x64.exe"
 msgstr ""
+"Visual C++ Redistributable ডাউনলোড করা যায়নি।\n"
+"\n"
+"তোমার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করো,\n"
+"অথবা এটি নিজে ডাউনলোড করো:\n"
+"https://aka.ms/vs/17/release/vc_redist.x64.exe"
 
 #: NSIS:VCRedistDownloading
 msgctxt "NSIS:VCRedistDownloading"
@@ -1167,7 +1188,7 @@ msgid ""
 msgstr ""
 "তোমার সিস্টেমে Microsoft Visual C++ Redistributable ইনস্টল করা নেই।\n"
 "\n"
-"${APPNAME} সঠিকভাবে চালানোর জন্য এটি প্রয়োজন।\n"
+"${APPNAME} সঠিকভাবে চালানোর জন্য এটি প্রয়োজন।\n"
 "\n"
 "তুমি কি এখন এটি ডাউনলোড ও ইনস্টল করতে চাও? (প্রায় ২৫ MB)"
 
@@ -1181,3 +1202,9 @@ msgid ""
 "You can download it manually from:\n"
 "https://aka.ms/vs/17/release/vc_redist.x64.exe"
 msgstr ""
+"তুমি Visual C++ Redistributable ইনস্টল করা এড়িয়ে যাওয়ার সিদ্ধান্ত নিয়েছ।\n"
+"\n"
+"এটি ছাড়া ${APPNAME} সঠিকভাবে কাজ নাও করতে পারে।\n"
+"\n"
+"তুমি এটি নিজে ডাউনলোড করতে পারো:\n"
+"https://aka.ms/vs/17/release/vc_redist.x64.exe"
