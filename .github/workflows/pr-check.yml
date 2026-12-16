@@ -215,7 +215,7 @@ jobs:
 
           mkdir -p dist/win/plugins
           curl -L -o NScurl.zip "https://github.com/negrutiu/nsis-nscurl/releases/download/v25.11.11.274/NScurl.zip"
-          unzip -o NScurl.zip -d NScurl_temp
+          7z x -y NScurl.zip -oNScurl_temp
           cp NScurl_temp/Plugins/x86-unicode/NScurl.dll "dist/win/plugins/"
           rm -rf NScurl.zip NScurl_temp
 
