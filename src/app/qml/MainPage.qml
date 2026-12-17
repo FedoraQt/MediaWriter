@@ -19,7 +19,6 @@
  */
 
 import QtQuick
-import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 
 Page {
@@ -28,26 +27,30 @@ Page {
     imageSource: "qrc:/mainPageImage"
     text: qsTr("Select Image Source")
 
-    QQC2.RadioButton {
+    readonly property string restoreLabel: drives.restoreableDrives.length === 1
+        ? qsTr("Restore <b>%1</b>")
+        : qsTr("Restore a USB drive (%1 available)")
+
+    MnemonicRadioButton {
         checked: selectedOption == Units.MainSelect.Download
-        text: qsTr("Download automatically")
+        mnemonicText: qsTr("Download automatically")
         onClicked: {
             selectedOption = Units.MainSelect.Download
         }
     }
 
-    QQC2.RadioButton {
-        text: qsTr("Select .iso file")
+    MnemonicRadioButton {
+        mnemonicText: qsTr("Select .iso file")
         onClicked: {
             selectedOption = Units.MainSelect.Write
             releases.selectLocalFile("")
         }
     }
 
-    QQC2.RadioButton {
-        id: restoreRadio
+    MnemonicRadioButton {
         visible: drives.restoreableDrives.length > 0
-        text: drives.restoreableDrives.length === 1 ? qsTr("Restore <b>%1</b>").arg(drives.restoreableDrives[0].name) : qsTr("Restore a USB drive (%1 available)").arg(drives.restoreableDrives.length)
+        mnemonicText: drives.restoreableDrives.length === 1 ? restoreLabel.arg(drives.restoreableDrives[0].name) : restoreLabel.arg(drives.restoreableDrives.length)
+        mnemonicSource: restoreLabel
         onClicked: {
             selectedOption = Units.MainSelect.Restore
         }
