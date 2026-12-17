@@ -54,6 +54,12 @@ If you want to help translate Fedora Media Writer, please visit our [Weblate pro
 
 Information about the individual Fedora flavors is retrieved from the Fedora websites and translated as a separate project.
 
+### Mnemonic keys
+
+The keyboard mnemonics of the interface are generated from the translations: `po/generate-mnemonic-keys.py` assigns every interactive label a letter that occurs in its translated text and writes the result to `src/app/mnemonicmap.cpp`. That file is committed and only changes when `po/build-translations.sh` is run, which requires [polib](https://pypi.org/project/polib/) (`python3 -m pip install polib`); the continuous integration regenerates the map to make sure it is never stale. Do not edit `src/app/mnemonicmap.cpp` by hand.
+
+Only ASCII letters are used as mnemonic keys, so they can be typed on every keyboard layout. A label whose translation contains no ASCII letter is shown without an underline and gets no keyboard shortcut. The modifier that activates the mnemonics is `Alt` on Linux and Windows and `Ctrl` on macOS.
+
 ## Troubleshooting
 
 If you experience any problem with the application, such as crashes or errors when writing to your drive, please open an issue here on GitHub.

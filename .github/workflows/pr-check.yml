@@ -13,7 +13,14 @@ jobs:
       - name: Install liblzma
         run: |
           sudo apt update
-          sudo apt install liblzma-dev
+          sudo apt install liblzma-dev python3-polib
+
+      - name: Check mnemonic key map
+        run: |
+          cd po
+          ./generate-mnemonic-keys.py ../src/app/mnemonicmap.cpp
+          git diff --exit-code ../src/app/mnemonicmap.cpp
+
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
